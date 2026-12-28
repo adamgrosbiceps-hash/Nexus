@@ -1,5 +1,5 @@
 
-const CACHE_NAME = 'nexus-shell-v2';
+const CACHE_NAME = 'nexus-shell-v3';
 
 const APP_SHELL = [
   './',
