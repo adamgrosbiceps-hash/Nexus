@@ -448,6 +448,179 @@ h1 em{color:#bd8af0}
   .creator-credit{right:18px;bottom:10px;font-size:9px}
 }
 
+
+/* ==========================================
+   NEXUS V1.1 — RESPONSIVE MOBILE FIXES
+   ========================================== */
+@media (max-width: 760px) {
+  #home {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 10px;
+    gap: 12px;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: 0;
+    padding: 16px;
+    border-radius: 20px;
+  }
+
+  .brand { padding-bottom: 14px; }
+  .nav-label { padding: 15px 8px 9px; }
+  .nav-list { gap: 7px; }
+  .nav-item { min-height: 54px; padding: 8px 10px; gap: 10px; }
+  .nav-icon { width: 36px; height: 36px; }
+  .sidebar-foot { margin-top: 14px; padding-top: 11px; }
+
+  .workspace {
+    width: 100%;
+    min-width: 0;
+    padding: 14px 5px 30px;
+  }
+
+  .topbar { gap: 10px; flex-wrap: wrap; }
+  .welcome { margin: 35px 0; padding: 0 2px 45px; }
+  .welcome h1 { overflow-wrap: anywhere; }
+  .decor { width: 58vw; right: -12%; bottom: 0; }
+
+  .schedule-head,
+  .projects-header,
+  .project-detail-head,
+  .roadmap-detail-head {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .schedule-actions,
+  .project-toolbar,
+  .project-detail-actions,
+  .roadmap-detail-actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .schedule-actions > button,
+  .project-detail-actions > button,
+  .roadmap-detail-actions > button {
+    flex: 1 1 auto;
+  }
+
+  .schedule-range {
+    max-width: 100%;
+    grid-template-columns: 38px minmax(0, 1fr) 38px;
+    gap: 6px;
+  }
+
+  .schedule-range #todayBtn {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .schedule-scroll { max-height: calc(100vh - 300px); }
+  .project-search { width: 100%; min-width: 0; }
+  .project-toolbar > button { width: 100%; }
+  .project-grid,
+  .roadmap-grid { grid-template-columns: minmax(0, 1fr); }
+
+  .project-detail-grid { grid-template-columns: minmax(0, 1fr); }
+  .project-panel,
+  .roadmap-progress-panel,
+  .roadmap-steps-panel,
+  .roadmap-chart-panel { min-width: 0; padding: 14px; }
+
+  .roadmap-progress-big { align-items: flex-start; flex-wrap: wrap; }
+  .roadmap-step {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .roadmap-step > input[type="checkbox"] {
+    flex: 0 0 18px;
+    margin-top: 2px;
+  }
+
+  .roadmap-step-content {
+    flex: 1 1 calc(100% - 30px);
+    width: 100%;
+    min-width: 0;
+  }
+
+  .roadmap-step-number {
+    display: flex;
+    width: 100%;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .roadmap-step .roadmap-step-number input[type="number"] {
+    flex: 1 1 100px;
+    width: auto;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .roadmap-step-number button {
+    flex: 1 1 110px;
+    min-height: 38px;
+  }
+
+  .roadmap-step-date {
+    width: 100%;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .roadmap-step-date input {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    min-height: 38px;
+  }
+
+  .roadmap-step-actions {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .roadmap-step-delete {
+    width: 100%;
+    min-height: 40px;
+  }
+
+  .roadmap-chart { width: 100%; overflow-x: auto; }
+  .roadmap-chart svg { min-width: 480px; }
+
+  .roadmap-modal,
+  .project-modal { width: 100%; max-width: 100%; padding: 17px; }
+
+  .project-task-add { flex-wrap: wrap; }
+  .project-task-add input { flex: 1 1 100%; width: 100%; }
+  .project-task-add button { width: 100%; }
+
+  .creator-credit {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    text-align: center;
+    padding: 12px;
+  }
+}
+
+@media (max-width: 380px) {
+  .schedule-btn { padding: 9px 10px; font-size: 11px; }
+  .roadmap-heading h2 { font-size: 26px; }
+  .roadmap-progress-big strong { font-size: 25px; }
+  .roadmap-step-number button { flex-basis: 100%; }
+}
+
 </style>
 
 <link rel="manifest" href="./manifest.webmanifest">
@@ -495,7 +668,7 @@ h1 em{color:#bd8af0}
         <span class="nav-arrow">›</span>
       </button>
     </nav>
-    <div class="sidebar-foot"><span>Nexus workspace</span><span>v1.0</span></div>
+    <div class="sidebar-foot"><span>Nexus workspace</span><span>v1.1</span></div>
   </aside>
   <section class="workspace">
     <header class="topbar">
